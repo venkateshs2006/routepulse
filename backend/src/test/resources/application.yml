@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:tourplanner_test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  ai:
+    openai:
+      api-key: unconfigured-fallback-mode
+
+app:
+  jwt:
+    secret: TestJwtSecretKeyForIntegrationTests2026MustBeAtLeast32Bytes!
+    expiration-ms: 86400000
+  ai:
+    timeout-seconds: 5
+  razorpay:
+    key-id: rzp_test_mock_key
+    key-secret: rzp_test_mock_secret
+    webhook-secret: mock_webhook_secret
+    per-tour-price: 499.00
+    subscription-price: 1499.00
+    mock-mode: true
+  cors:
+    allowed-origins: http://localhost:5173

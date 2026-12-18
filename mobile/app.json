@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "RoutePulse Travel Companion",
+    "slug": "routepulse-travel-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RoutePulse uses your location to provide real-time itinerary alerts and nearby tourist spot reminders."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow RoutePulse to check your location for real-time travel alerts."
+        }
+      ]
+    ]
+  }
+}
